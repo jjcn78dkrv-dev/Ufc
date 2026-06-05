@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UFC Arena</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(135deg, #dc2626, #7f1d1d);
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 20px;
+      margin-top: 18px;
+    }
+
+    nav {
+      background: #020617;
+      display: flex;
+      justify-content: center;
+      gap: 45px;
+      padding: 22px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 35px;
+    }
+
+    h2 {
+      font-size: 34px;
+      margin-bottom: 30px;
+    }
+
+    .card, .fighter {
+      background: #1e293b;
+      padding: 28px;
+      margin-bottom: 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+      font-size: 22px;
+    }
+
+    .card h3 {
+      font-size: 26px;
+      margin-top: 0;
+    }
+
+    .card p {
+      font-size: 22px;
+      line-height: 1.4;
+    }
+
+    #score {
+      font-size: 24px;
+      margin-bottom: 25px;
+    }
+
+    button {
+      background: #22c55e;
+      color: #052e16;
+      border: none;
+      padding: 18px 28px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>UFC Arena</h1>
+    <p>Lajme, luftëtarë dhe rezultate nga bota e UFC</p>
+  </header>
+
+  <nav>
+    <a href="#lajme">Lajme</a>
+    <a href="#luftetare">Luftëtarë</a>
+    <a href="#rezultate">Rezultate</a>
+  </nav>
+
+  <section id="lajme">
+    <h2>Lajmet e fundit</h2>
+
+    <div class="card">
+      <h3>Duel i madh sonte</h3>
+      <p>Dy luftëtarë kryesorë përballen në një ndeshje vendimtare.</p>
+    </div>
+
+    <div class="card">
+      <h3>Fitore spektakolare</h3>
+      <p>Një luftëtar i njohur fiton me nokaut në raundin e parë.</p>
+    </div>
+
+    <div class="card">
+      <h3>Trajner i ri</h3>
+      <p>Ekipi prezanton trajnerin për sezonin e ardhshëm.</p>
+    </div>
+  </section>
+
+  <section id="luftetare">
+    <h2>Luftëtarët e njohur</h2>
+
+    <div class="fighter">Jon Jones</div>
+    <div class="fighter">Islam Makhachev</div>
+    <div class="fighter">Alex Pereira</div>
+    <div class="fighter">Conor McGregor</div>
+  </section>
+
+  <section id="rezultate">
+    <h2>Rezultati live</h2>
+
+    <p id="score">Jon Jones 0 - 0 Tom Aspinall</p>
+
+    <button onclick="ndryshoRezultatin()">Ndrysho rezultatin</button>
+  </section>
+
+  <script>
+    function ndryshoRezultatin() {
+      document.getElementById("score").innerHTML =
+        "Jon Jones 1 - 0 Tom Aspinall";
+    }
+  </script>
+
+</body>
+</html>
